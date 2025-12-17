@@ -1,0 +1,110 @@
+{
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.autofetch": true,
+  "editor.tabSize": 2,
+  "prettier.singleQuote": true,
+  "prettier.semi": false,
+  "[vue]": {
+    "editor.defaultFormatter": "Vue.volar"
+  },
+  "editor.renderWhitespace": "none",
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "git.confirmSync": false,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.ignoreLegacyWarning": true,
+  // "editor.fontFamily": "'Agave Nerd Font Mono','Cascadia Code PL','JetBrains Mono Light','Fira Code',Menlo,Monaco, 'Courier New', monospace",
+  "editor.fontFamily": "Agave Nerd Font,'CascadiaCodePL-Light','JetBrains Mono',Fira Code,Menlo,Monaco, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.minimap.enabled": false,
+  "editor.accessibilitySupport": "off",
+  "git.autorefresh": false,
+  "tailwindCSS.experimental.classRegex": [
+    ["tv\\((([^()]*|\\([^()]*\\))*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]
+  ],
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "editor.cursorBlinking": "smooth",
+  "prettier.singleAttributePerLine": true,
+  "workbench.colorTheme": "Monokai",
+  "tailwindCSS.experimental.configFile": null,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.editor.empty.hint": "hidden",
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "editor.semanticHighlighting.enabled": false,
+  "editor.semanticTokenColorCustomizations": {},
+  "workbench.colorCustomizations": {},
+  "workbench.preferredHighContrastColorTheme": "Quiet Light",
+  "workbench.activityBar.location": "top",
+  "git.openRepositoryInParentFolders": "never",
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredLightColorTheme": "Vitesse Dark",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "editor.fontSize": 15.5,
+  "eslint.format.enable": true,
+  "editor.wordWrap": "on",
+  "workbench.preferredDarkColorTheme": "Vitesse Black",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.startupEditor": "none",
+  "git.enableSmartCommit": true,
+  "workbench.iconTheme": "catppuccin-mocha",
+  "window.commandCenter": false,
+  "unocss.underline": true,
+  "errorLens.excludeBySource": [
+    "cSpell",
+    "Grammarly",
+    "eslint"
+  ],
+  // ESLint config: https://github.com/antfu/eslint-config
+  "eslint.codeAction.showDocumentation": {
+    "enable": true
+  },
+  "eslint.quiet": true,
+  // Silent the stylistic rules in you IDE, but still auto fix them
+  "eslint.rules.customizations": [
+    { "rule": "style/*", "severity": "off" },
+    { "rule": "format/*", "severity": "off" },
+    { "rule": "*-indent", "severity": "off" },
+    { "rule": "*-spacing", "severity": "off" },
+    { "rule": "*-spaces", "severity": "off" },
+    { "rule": "*-order", "severity": "off" },
+    { "rule": "*-dangle", "severity": "off" },
+    { "rule": "*-newline", "severity": "off" },
+    { "rule": "*quotes", "severity": "off" },
+    { "rule": "*semi", "severity": "off" }
+  ],
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "vue",
+    "html",
+    "markdown",
+    "json",
+    "jsonc",
+    "yaml",
+    "toml"
+  ],
+  "Codegeex.Privacy": true,
+  "window.zoomLevel": 0.5,
+  "workbench.sideBar.location": "right"
+}
