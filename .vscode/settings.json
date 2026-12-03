@@ -11,8 +11,8 @@
   "workbench.startupEditor": "newUntitledFile",
   "workbench.navigationControl.enabled": false,
   "workbench.layoutControl.enabled": false,
-  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
-  "workbench.preferredLightColorTheme": "Linear Colorblind Light",
+  "workbench.iconTheme": "catppuccin-mocha",
+  "workbench.preferredLightColorTheme": "Trae Light",
   "workbench.preferredDarkColorTheme": "Trae Dark",
 
   // --- 编辑器标签页 ---
@@ -31,9 +31,9 @@
   // ===========================================================
   // 编辑器：字体 / 光标 / 显示
   // ===========================================================
-  "editor.fontFamily": "'OpenMono','Cascadia Code','思源黑体'",
-  "editor.fontSize": 14,
-  "editor.fontWeight": "500",
+  "editor.fontFamily": "'Agave Nerd Font Mono','Cascadia Code','思源黑体'",
+  "editor.fontSize": 15,
+  "editor.fontWeight": "600",
   "editor.fontLigatures": true,
   "editor.lineHeight": 1.6,
   "editor.lineNumbers": "on",
@@ -368,8 +368,8 @@
   // ===========================================================
   // 终端
   // ===========================================================
-  "terminal.integrated.fontFamily": "'OpenMono Nerd', 'Cascadia Code'",
-  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.fontFamily": "'Agave Nerd Font Mono', 'Cascadia Code'",
+  "terminal.integrated.fontSize": 14,
   "terminal.integrated.fontWeight": "normal",
   "terminal.integrated.lineHeight": 0,
   "terminal.integrated.cursorStyle": "line",
